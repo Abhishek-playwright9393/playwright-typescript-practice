@@ -16,4 +16,10 @@ await page.getByRole("abhishek"):
 
 await page.getByRole("cricket"):
 
+<<<<<<< HEAD
+
+
+await page.getByRole("bangalore"):
+=======
 await page.locator('kala');
+>>>>>>> origin/main
