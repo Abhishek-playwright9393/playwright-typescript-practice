@@ -1720,3 +1720,5 @@ await page.getByTestId('pagination-next').click();
 await page.locator('#good')
 });
 
+await page.getbytext('Harish').click
+
