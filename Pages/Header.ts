@@ -15,3 +15,7 @@ async search(text:string){
 await page.getByRole("abhishek"):
 
 await page.getByRole("cricket"):
+
+
+
+await page.getByRole("bangalore"):
