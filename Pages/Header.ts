@@ -14,4 +14,6 @@ async search(text:string){
 }
 await page.getByRole("abhishek"):
 
-await page.locator('charish');
+await page.getByRole("cricket"):
+
+await page.locator('kala');
