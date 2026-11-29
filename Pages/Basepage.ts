@@ -15,5 +15,7 @@ async reload(){
 
 }
 
+await page.getByText("veda");
+
 
 
